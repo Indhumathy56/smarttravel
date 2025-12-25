@@ -1,0 +1,79 @@
+body { background: #eef3ff; font-family: "Poppins", sans-serif; }
+
+/* HERO SECTION */
+.plan-hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(rgba(0,40,100,0.5), rgba(0,40,100,0.7)),
+                url('images/home-bg.jpg') center/cover no-repeat;
+    color: #fff;
+    border-radius: 0 0 35px 35px;
+}
+
+.plan-hero h1 { font-size: 42px; font-weight: 700; margin-bottom: 10px; }
+.plan-hero p { font-size: 18px; }
+
+/* FORM CONTAINER */
+.plan-form {
+    width: 90%;
+    max-width: 500px;
+    margin: -40px auto 60px auto;
+    background: rgba(255,255,255,0.85);
+    padding: 25px 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.plan-form .msg {
+    background: #28a745;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.plan-form label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: 600;
+}
+
+.plan-form input, 
+.plan-form select {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.plan-form input:focus, .plan-form select:focus {
+    outline: 2px solid #4c7dff;
+}
+
+/* BUTTON */
+.plan-form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg,#316bff,#769bff);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plan-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(49,107,255,.6);
+}
+
+/* MOBILE */
+@media(max-width:480px){
+    .plan-form { width: 95%; }
+    .plan-hero h1 { font-size: 28px; }
+}

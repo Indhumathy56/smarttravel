@@ -1,0 +1,193 @@
+/* ========== GLOBAL STYLES ========== */
+body {
+    background: #eef3ff;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ========== HERO SECTION ========== */
+.mood-hero {
+    height: 330px;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url("images/mood.jpg") center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    border-radius: 0 0 35px 35px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes fadeInHero {
+    from { opacity: 0; transform: translateY(-25px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- HERO TEXT ---------- */
+.hero-content h1 {
+    font-size: 42px;
+    color: #fff;
+    font-weight: 700;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.9);
+}
+
+.hero-content p {
+    color: #ddd;
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+/* ========== MOOD SELECT BOX ========== */
+.mood-box {
+    width: 70%;
+    margin: -40px auto 20px;
+    padding: 25px;
+
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+    animation: floatUp 1s ease-in-out;
+}
+
+@keyframes floatUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.mood-box select {
+    padding: 14px 18px;
+    width: 260px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background: #fff;
+    transition: 0.3s ease;
+}
+
+.mood-box select:hover {
+    border-color: #5988ff;
+    box-shadow: 0 0 10px rgba(89, 136, 255, 0.4);
+}
+
+.mood-box button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #316bff, #769bff);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.mood-box button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(49, 107, 255, 0.4);
+}
+
+/* ========== SECTION TITLE ========== */
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 30px 0 10px;
+    color: #2a3f8a;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* ========== GRID ========== */
+.mood-grid {
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+/* ========== DESTINATION CARD ========== */
+.mood-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transition: 0.4s ease;
+}
+
+.mood-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.mood-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 18px;
+}
+
+.card-body h3 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.card-body p {
+    color: #666;
+    margin: 6px 0 12px;
+}
+
+/* ========== BUTTON ========== */
+.btn {
+    padding: 10px 16px;
+    background: #3867ff;
+    color: #fff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #264edb;
+}
+
+/* ========== MOBILE RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .mood-hero {
+        height: 260px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .mood-box {
+        width: 92%;
+        flex-direction: column;
+    }
+}

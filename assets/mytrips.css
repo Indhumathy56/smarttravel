@@ -1,0 +1,44 @@
+.mytrips-container {
+    width: 90%;
+    margin: 40px auto;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.trip-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+}
+
+.trip-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+}
+
+.trip-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.trip-body {
+    padding: 15px 20px;
+}
+
+.trip-body h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.trip-body p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+}

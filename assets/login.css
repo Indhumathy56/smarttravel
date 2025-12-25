@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#eef3ff;
+}
+
+/* HERO BACKGROUND */
+.login-hero{
+    height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.6)),
+        url("images/mood.jpg") center/cover no-repeat;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* LOGIN CARD */
+.login-card{
+    width:380px;
+    padding:35px 30px;
+
+    background:rgba(255,255,255,.2);
+    backdrop-filter:blur(18px);
+
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,.3);
+
+    animation:fadeUp .9s ease;
+}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(25px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+.login-card h2{
+    font-size:28px;
+    color:#fff;
+    margin-bottom:8px;
+}
+
+.login-card p{
+    color:#ddd;
+    margin-bottom:25px;
+}
+
+/* INPUTS */
+.login-card input{
+    width:100%;
+    padding:14px 16px;
+    margin-bottom:15px;
+
+    border:none;
+    border-radius:10px;
+    font-size:15px;
+}
+
+.login-card input:focus{
+    outline:2px solid #4c7dff;
+}
+
+/* BUTTON */
+.login-card button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient(90deg,#316bff,#769bff);
+    color:#fff;
+
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-card button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(49,107,255,.6);
+}
+
+/* LINKS */
+.links{
+    margin-top:18px;
+}
+
+.links a{
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+    opacity:.9;
+}
+
+.links a:hover{
+    text-decoration:underline;
+}
+
+/* MOBILE */
+@media(max-width:480px){
+    .login-card{
+        width:90%;
+    }
+}
